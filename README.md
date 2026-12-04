@@ -1,38 +1,20 @@
-# # HF Linux – Penetration Testing Project
+# # # HF Linux – Penetration Testing Project
 
 ## Project Overview
+A hands-on penetration testing project performed against the HF2019-Linux machine in an authorized lab environment.
 
-This project documents a hands-on penetration testing exercise performed against the HF2019-Linux machine in an authorized lab environment.
+The assessment covered network reconnaissance, service enumeration, WordPress security testing, SQL injection, credential analysis, SSH access, and Linux privilege escalation.
 
-The objective was to identify exposed services, enumerate the WordPress application, investigate a SQL injection vulnerability in the WP Google Maps plugin, retrieve and crack a password hash, obtain SSH access, and perform privilege escalation.
+## Lab Environment
 
-## Target Information
-
-| Item | Details |
+| Component | Details |
 |---|---|
+| Attacker | Kali Linux |
+| Target | HF2019-Linux |
 | Target IP | 10.0.2.8 |
-| Attacker Machine | Kali Linux |
-| FTP | vsftpd 3.0.3 |
-| SSH | OpenSSH 7.4p1 |
-| Web Server | Apache 2.4.25 |
-| WordPress | 5.2.3 |
-| Webmin | MiniServ 1.890 |
-
-## Penetration Testing Phases
-
-1. Reconnaissance
-2. Scanning and Enumeration
-3. Vulnerability Assessment
-4. Exploitation – SQL Injection
-5. Credential Extraction
-6. Password Hash Cracking
-7. Initial Access – SSH
-8. Privilege Escalation
-9. Root Access Verification
+| Web Application | WordPress 5.2.3 |
 
 ## Tools Used
-
-- Kali Linux
 - Netdiscover
 - Nmap
 - WPScan
@@ -40,28 +22,29 @@ The objective was to identify exposed services, enumerate the WordPress applicat
 - John the Ripper
 - SSH
 
-## Key Findings
+## Project Documentation
 
-- Anonymous FTP login was permitted.
-- WordPress application files were accessible through FTP.
-- WordPress 5.2.3 was identified.
-- XML-RPC was enabled.
-- Upload directory listing was enabled.
-- WP Google Maps SQL injection was investigated and tested.
-- A WordPress password hash was retrieved and cracked.
-- SSH access was obtained as the webmaster user.
-- Excessive sudo permissions allowed privilege escalation to root.
+1. [Reconnaissance](reconnaissance/README.md)
+2. [Scanning – Nmap Results](scanning/nmap-results.txt)
+3. [Enumeration](enumeration/README.md)
+4. [Vulnerability Assessment](vulnerability-assessment/README.md)
+5. [Credential Analysis](credential-analysis/README.md)
+6. [Initial Access – SSH](initial-access/README.md)
+7. [Privilege Escalation](privilege-escalation/README.md)
+8. [Final Report](report/FINAL-REPORT.md)
 
-## Learning Outcomes
+## Screenshots
+Practical lab screenshots are included in this repository.
 
-- Network reconnaissance and host discovery.
-- Port scanning and service enumeration.
-- WordPress security assessment.
-- SQL injection testing.
-- Password hash cracking.
-- SSH authentication.
-- Linux privilege escalation.
+## Key Learning Outcomes
+- Network discovery and port scanning
+- FTP and WordPress enumeration
+- SQL injection testing
+- Password hash analysis
+- SSH authentication
+- Linux privilege escalation
 
 ## Disclaimer
+This project was conducted in an authorized lab environment for educational purposes only. No unauthorized systems were targeted.
 
-This project was performed in an authorized lab environment for educational purposes only. No real-world systems were targeted.
+**Author:** Amalu George
