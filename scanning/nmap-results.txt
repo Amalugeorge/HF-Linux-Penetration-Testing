@@ -1,0 +1,28 @@
+# Nmap Scan Results
+
+## Target
+Target IP: 10.0.2.8
+Attacker: Kali Linux
+
+## Command Used
+nmap -sC -sV 10.0.2.8
+
+## Open Ports and Services
+
+Port 21 - FTP
+Service: vsftpd 3.0.3
+Finding: Anonymous FTP login allowed.
+
+Port 22 - SSH
+Service: OpenSSH 7.4p1
+
+Port 80 - HTTP
+Service: Apache 2.4.25
+Application: WordPress 5.2.3
+
+Port 10000 - HTTPS
+Service: MiniServ 1.890 (Webmin)
+
+## Conclusion
+The scan identified four open ports and their associated services.
+These findings were used for further enumeration.
