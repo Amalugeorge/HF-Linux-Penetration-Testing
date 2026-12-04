@@ -1,5 +1,4 @@
-# # # HF Linux – Penetration Testing Project
-
+# HF Linux – Penetration Testing Project
 ## Project Overview
 A hands-on penetration testing project performed against the HF2019-Linux machine in an authorized lab environment.
 
