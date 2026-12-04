@@ -35,6 +35,14 @@ The assessment covered network reconnaissance, service enumeration, WordPress se
 ## Screenshots
 Practical lab screenshots are included in this repository.
 
+![Lab Screenshot 1](hf%20linux1.png)
+![Lab Screenshot 2](hf%20linux2.png)
+![Lab Screenshot 3](hf%20linux3.png)
+![Lab Screenshot 4](hf%20linux4.png)
+![Lab Screenshot 5](hf%20linux5.png)
+![Lab Screenshot 6](hf%20linux6.png)
+![Lab Screenshot 7](hf%20linux7.png)
+
 ## Key Learning Outcomes
 - Network discovery and port scanning
 - FTP and WordPress enumeration
